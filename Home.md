@@ -22,9 +22,6 @@ In this section, you'll find a curated list of useful links related to this proj
 - [Kubernetes Ingress-Nginx TLS Guide](https://kubernetes.github.io/ingress-nginx/user-guide/tls/) - Learn how to configure TLS (Transport Layer Security) for your Kubernetes Ingress using Ingress-Nginx. This guide will help you secure your microservices and enable encrypted communication.
 - [SSL/TLS for Kubernetes with Cert-Manager and Let's Encrypt](https://akyriako.medium.com/ssl-tls-for-kubernetes-with-cert-manager-and-lets-encrypt-87846ca74cb4) - Dive into the world of SSL/TLS security in Kubernetes using Cert-Manager and Let's Encrypt. This article explains how to set up secure communication in your Kubernetes clusters.
 - [Stack Overflow: When should I use StatefulSet? Can I deploy a database in StatefulSet?](https://stackoverflow.com/questions/68157219/when-should-i-use-statefulset-can-i-deploy-database-in-statefulset) - Explore this Stack Overflow discussion to understand when to use StatefulSet in Kubernetes and whether it's suitable for deploying databases.
-- [Using Certificates from Azure Key Vault in ASP.NET Core](https://damienbod.com/2020/04/09/using-certificates-from-azure-key-vault-in-asp-net-core/) - Explore this blog post to learn how to use certificates from Azure Key Vault in ASP.NET Core, enhancing the security of your web applications.
-- [Using Azure Key Vault Secrets with .NET Core 7 Web API](https://medium.com/@chiragrdarji/using-azure-key-vault-secrets-with-net-core-7-web-api-60bfcb8d32c3) - This article provides a comprehensive guide on how to utilize Azure Key Vault Secrets with a .NET Core 7 Web API. It covers the process of integrating Azure Key Vault for securely managing application secrets and keys in a .NET Core web application, enhancing security, and simplifying key management. The tutorial discusses the setup, configuration, and practical implementation of Azure Key Vault, making it a valuable resource for developers looking to enhance the security of their .NET Core 7 web applications.
-
 
 ## Tutorials
 
@@ -38,7 +35,12 @@ Our collection of tutorials is designed to help you get started with this projec
 
 In this section, we document common issues and solutions encountered during [Your Project Name] development. If you run into problems, refer to this section for guidance.
 
-- **Issue 1:** [Description of the issue and the solution.]
+- *Issue 1: Scaling an IdentityServer4 Service*
+- [Scaling an IdentityServer4 Service](https://stackoverflow.com/questions/45233415/scaling-an-identityserver4-service) - A Stack Overflow thread with solutions and insights on scaling IdentityServer4 when dealing with multiple instances.
+- [Entity Framework Core Key Storage Providers](https://learn.microsoft.com/en-us/aspnet/core/security/data-protection/implementation/key-storage-providers?view=aspnetcore-7.0&tabs=netcore-cli#entity-framework-core) - Official Microsoft documentation that explains how to use Entity Framework Core as a key storage provider for the Data Protection API in ASP.NET Core, enabling state and key sharing between instances.
+- [Using Certificates from Azure Key Vault in ASP.NET Core](https://damienbod.com/2020/04/09/using-certificates-from-azure-key-vault-in-asp-net-core/) - Explore this blog post to learn how to use certificates from Azure Key Vault in ASP.NET Core, enhancing the security of your web applications.
+- [Using Azure Key Vault Secrets with .NET Core 7 Web API](https://medium.com/@chiragrdarji/using-azure-key-vault-secrets-with-net-core-7-web-api-60bfcb8d32c3) - This article provides a comprehensive guide on how to utilize Azure Key Vault Secrets with a .NET Core 7 Web API. It covers the process of integrating Azure Key Vault for securely managing application secrets and keys in a .NET Core web application, enhancing security, and simplifying key management. The tutorial discusses the setup, configuration, and practical implementation of Azure Key Vault, making it a valuable resource for developers looking to enhance the security of their .NET Core 7 web applications.
+
 - **Issue 2:** [Description of the issue and the solution.]
 - **Issue 3:** [Description of the issue and the solution.]
 
