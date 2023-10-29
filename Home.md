@@ -23,6 +23,8 @@ In this section, you'll find a curated list of useful links related to this proj
 - [SSL/TLS for Kubernetes with Cert-Manager and Let's Encrypt](https://akyriako.medium.com/ssl-tls-for-kubernetes-with-cert-manager-and-lets-encrypt-87846ca74cb4) - Dive into the world of SSL/TLS security in Kubernetes using Cert-Manager and Let's Encrypt. This article explains how to set up secure communication in your Kubernetes clusters.
 - [Stack Overflow: When should I use StatefulSet? Can I deploy a database in StatefulSet?](https://stackoverflow.com/questions/68157219/when-should-i-use-statefulset-can-i-deploy-database-in-statefulset) - Explore this Stack Overflow discussion to understand when to use StatefulSet in Kubernetes and whether it's suitable for deploying databases.
 - [Using Certificates from Azure Key Vault in ASP.NET Core](https://damienbod.com/2020/04/09/using-certificates-from-azure-key-vault-in-asp-net-core/) - Explore this blog post to learn how to use certificates from Azure Key Vault in ASP.NET Core, enhancing the security of your web applications.
+- [Using Azure Key Vault Secrets with .NET Core 7 Web API](https://medium.com/@chiragrdarji/using-azure-key-vault-secrets-with-net-core-7-web-api-60bfcb8d32c3) - This article provides a comprehensive guide on how to utilize Azure Key Vault Secrets with a .NET Core 7 Web API. It covers the process of integrating Azure Key Vault for securely managing application secrets and keys in a .NET Core web application, enhancing security, and simplifying key management. The tutorial discusses the setup, configuration, and practical implementation of Azure Key Vault, making it a valuable resource for developers looking to enhance the security of their .NET Core 7 web applications.
+
 
 ## Tutorials
 
