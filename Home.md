@@ -4,7 +4,7 @@
 
 Welcome to the official project wiki for *Simple Netflix Server*. This wiki serves as a comprehensive resource hub for developers and contributors working on this project. It's designed to help you access important information, useful links, and tutorials that will assist you throughout the development process.
 
-### About [Your Project Name]
+### About 
 
 This project is a sophisticated backend solution built upon microservices architecture, designed to power a Netflix-like streaming service. It breaks down the monolithic application into modular, independently scalable services, ensuring high performance, fault tolerance, and efficient development. Whether you're an experienced developer or just starting your microservices journey, this wiki is your central reference for navigating this intricate system effectively.
 
