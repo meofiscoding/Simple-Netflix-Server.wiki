@@ -17,7 +17,7 @@ This project is a sophisticated backend solution built upon microservices archit
 
 ## Useful Links
 
-In this section, you'll find a curated list of useful links related to [Your Project Name]. These links can include official project documentation, external resources, and references to help you understand the project better and work effectively.
+In this section, you'll find a curated list of useful links related to this project. These links can include official project documentation, external resources, and references to help you understand the project better and work effectively.
 - [IdentityServer4 for authentication and authorization with multiple instances using Signing Key](https://letienthanh0212.medium.com/identityserver4-for-authentication-and-authorization-with-multiple-instances-using-signing-key-c7cb6f3ea643) - This article provides a detailed guide on implementing IdentityServer4 for authentication and authorization in a multi-instance environment, emphasizing the usage of signing keys for security and scalability.
 - [Community Forum](URL) - Join the community discussions and get help from other contributors.
 - [Issue Tracker](URL) - Report and track issues, bugs, and feature requests.
