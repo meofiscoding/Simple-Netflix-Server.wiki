@@ -19,17 +19,17 @@ This project is a sophisticated backend solution built upon microservices archit
 
 In this section, you'll find a curated list of useful links related to this project. These links can include official project documentation, external resources, and references to help you understand the project better and work effectively.
 - [IdentityServer4 for authentication and authorization with multiple instances using Signing Key](https://letienthanh0212.medium.com/identityserver4-for-authentication-and-authorization-with-multiple-instances-using-signing-key-c7cb6f3ea643) - This article provides a detailed guide on implementing IdentityServer4 for authentication and authorization in a multi-instance environment, emphasizing the usage of signing keys for security and scalability.
-- [Community Forum](URL) - Join the community discussions and get help from other contributors.
-- [Issue Tracker](URL) - Report and track issues, bugs, and feature requests.
-- [Official Website](URL) - Explore the project's official website for the latest news and updates.
+- [Kubernetes Ingress-Nginx TLS Guide](https://kubernetes.github.io/ingress-nginx/user-guide/tls/) - Learn how to configure TLS (Transport Layer Security) for your Kubernetes Ingress using Ingress-Nginx. This guide will help you secure your microservices and enable encrypted communication.
+- [SSL/TLS for Kubernetes with Cert-Manager and Let's Encrypt](https://akyriako.medium.com/ssl-tls-for-kubernetes-with-cert-manager-and-lets-encrypt-87846ca74cb4) - Dive into the world of SSL/TLS security in Kubernetes using Cert-Manager and Let's Encrypt. This article explains how to set up secure communication in your Kubernetes clusters.
+- [Stack Overflow: When should I use StatefulSet? Can I deploy a database in StatefulSet?](https://stackoverflow.com/questions/68157219/when-should-i-use-statefulset-can-i-deploy-database-in-statefulset) - Explore this Stack Overflow discussion to understand when to use StatefulSet in Kubernetes and whether it's suitable for deploying databases.
 
 ## Tutorials
 
-Our collection of tutorials is designed to help you get started with [Your Project Name] and master its core concepts. Whether you're a beginner or an advanced user, you'll find valuable resources here.
+Our collection of tutorials is designed to help you get started with this project and master its core concepts. Whether you're a beginner or an advanced user, you'll find valuable resources here.
 
-- [Getting Started Tutorial](URL) - A step-by-step guide to setting up [Your Project Name] on your local development environment.
-- [Advanced Feature Tutorial](URL) - Dive deeper into [Your Project Name] with this advanced tutorial covering specific features or use cases.
-- [Troubleshooting Guide](URL) - If you encounter issues, this guide will help you diagnose and solve common problems.
+- [HTTPS Ingress in Kubernetes (YouTube Tutorial)](https://www.youtube.com/watch?v=M7t0cpQyzKA) - Watch this YouTube tutorial to learn how to set up HTTPS ingress in Kubernetes, ensuring secure communication within your cluster.
+
+- [Deploy Angular to Vercel: A Step by Step Guide (YouTube Tutorial)](https://www.youtube.com/watch?v=y2ubmHHS2RU&t=220s) - Follow this step-by-step guide on YouTube to deploy an Angular application to Vercel, a popular hosting platform for frontend projects.
 
 ## Troubleshooting
 
@@ -50,7 +50,3 @@ We welcome contributions to [Your Project Name] and its wiki. If you'd like to g
 - Submit a pull request.
 
 Your contributions are greatly appreciated and help make this project and its wiki more valuable to the community.
-
-## License
-
-[Specify the license for your project and its wiki if applicable.]
