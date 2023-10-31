@@ -31,6 +31,8 @@ Our collection of tutorials is designed to help you get started with this projec
 
 - [Deploy Angular to Vercel: A Step by Step Guide (YouTube Tutorial)](https://www.youtube.com/watch?v=y2ubmHHS2RU&t=220s) - Follow this step-by-step guide on YouTube to deploy an Angular application to Vercel, a popular hosting platform for frontend projects.
 
+- [Web Scraping in C#](https://www.zenrows.com/blog/web-scraping-c-sharp#install-html-agility-pack): This tutorial is highly useful for individuals interested in web scraping as it offers a step-by-step guide on setting up the necessary tools and libraries in C# to extract data from websites efficiently. It covers installation instructions and provides insights into web scraping techniques, making it a valuable resource for those looking to harness web data for various purposes, such as data analysis, research, or automation.
+
 ## Troubleshooting
 
 In this section, we document common issues and solutions encountered during [Your Project Name] development. If you run into problems, refer to this section for guidance.
