@@ -48,7 +48,9 @@ In this section, we document common issues and solutions encountered during [You
 - **Issue 2: Troubleshooting 'npm ERR! peer angular/compiler@11.2.8' Error in Angular Projects**
 - [Troubleshooting Angular Project](https://stackoverflow.com/questions/66989383/could-not-resolve-dependency-npm-err-peer-angular-compiler11-2-8) - This Stack Overflow thread discusses and provides solutions for a common issue when working with Angular projects. The error "npm ERR! peer angular/compiler@11.2.8" can be problematic, and this thread offers insights on how to resolve it. It can help Angular developers overcome this specific issue and continue with their projects smoothly.
 
-- **Issue 3:** [Description of the issue and the solution.]
+- **Issue 3: Cross origin problem when playing Jwplayer**  
+ [Troubleshooting JWPlayer 7 Error: 'Cannot Load M3U8 - Crossdomain Access Denied' (Chrome on Windows 10)](https://stackoverflow.com/questions/44396741/jwplayer-7-error-cannot-load-m3u8-crossdomain-access-denied-chrome-only-win-10) - This Stack Overflow thread addresses a common issue with JWPlayer 7, specifically the 'Cannot Load M3U8 - Crossdomain Access Denied' error, which is observed in Chrome on Windows 10. If you encounter this error while working with JWPlayer, this thread provides insights and potential solutions to resolve the issue, allowing you to stream your content without interruption.
+
 
 ## Contributing
 
