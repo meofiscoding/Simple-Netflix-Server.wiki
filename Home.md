@@ -51,6 +51,9 @@ In this section, we document common issues and solutions encountered during [You
 - **Issue 3: Cross origin problem when playing Jwplayer**  
  [Troubleshooting JWPlayer 7 Error: 'Cannot Load M3U8 - Crossdomain Access Denied' (Chrome on Windows 10)](https://stackoverflow.com/questions/44396741/jwplayer-7-error-cannot-load-m3u8-crossdomain-access-denied-chrome-only-win-10) - This Stack Overflow thread addresses a common issue with JWPlayer 7, specifically the 'Cannot Load M3U8 - Crossdomain Access Denied' error, which is observed in Chrome on Windows 10. If you encounter this error while working with JWPlayer, this thread provides insights and potential solutions to resolve the issue, allowing you to stream your content without interruption.
 
+- **Issue 4: Move project to a new folder is VS**
+- [Guidance for Relocating Projects in Visual Studio for Improved Code Organization](https://stackoverflow.com/questions/70839426/move-project-to-a-new-folder-in-visual-studio) - The link offers instructions on how to move a project to a new folder in Visual Studio. This guidance is useful for reorganizing code and improving project structure, leading to better code management and collaboration among team members.
+
 
 ## Contributing
 
