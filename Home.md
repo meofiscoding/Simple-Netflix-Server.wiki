@@ -34,6 +34,7 @@ Our collection of tutorials is designed to help you get started with this projec
 - [Deploy Angular to Vercel: A Step by Step Guide (YouTube Tutorial)](https://www.youtube.com/watch?v=y2ubmHHS2RU&t=220s) - Follow this step-by-step guide on YouTube to deploy an Angular application to Vercel, a popular hosting platform for frontend projects.
 
 - [Web Scraping in C#](https://www.zenrows.com/blog/web-scraping-c-sharp#install-html-agility-pack): This tutorial is highly useful for individuals interested in web scraping as it offers a step-by-step guide on setting up the necessary tools and libraries in C# to extract data from websites efficiently. It covers installation instructions and provides insights into web scraping techniques, making it a valuable resource for those looking to harness web data for various purposes, such as data analysis, research, or automation.
+- [Streamlining .NET 7 Console App Development with Serilog](https://www.kenlea.me.uk/posts/2023/05/net-7-console-app-with-serilog/) - This link provides a valuable resource for developers looking to enhance their .NET 7 console applications using Serilog. It offers a comprehensive guide that demonstrates how to integrate Serilog, a popular logging library, into your .NET 7 projects, enabling efficient and effective logging capabilities. Whether you're a beginner or an experienced developer, this resource can help you improve your console app's logging and debugging processes, ultimately making your application more robust and maintainable.
 
 ## Troubleshooting
 
