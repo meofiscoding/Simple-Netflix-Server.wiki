@@ -61,6 +61,22 @@ In this section, we document common issues and solutions encountered during [You
 - **Issue 4: Move project to a new folder is VS**
 - [Guidance for Relocating Projects in Visual Studio for Improved Code Organization](https://stackoverflow.com/questions/70839426/move-project-to-a-new-folder-in-visual-studio) - The link offers instructions on how to move a project to a new folder in Visual Studio. This guidance is useful for reorganizing code and improving project structure, leading to better code management and collaboration among team members.
 
+- **Tips for Troubleshooting ASP.NET Core JWT Authentication 401 Issue:**
+- [Troubleshooting ASP.NET Core JWT Authentication 401 Unauthorized Issue](https://stackoverflow.com/questions/61976960/asp-net-core-jwt-authentication-always-throwing-401-unauthorized) - This link leads to a Stack Overflow question discussing an issue with ASP.NET Core JWT authentication consistently throwing a 401 Unauthorized status. The community responses likely provide insights, solutions, and troubleshooting tips for developers encountering similar problems. It serves as a valuable resource for individuals looking to resolve authentication challenges in ASP.NET Core applications using JWT.
+- If you're seeing a 401 Unauthorized error with the access token:
+  - Check the "aud" claim in the token.
+  - If it contains a resource, it might indicate a misconfiguration.
+
+**To Fix:**
+
+- Ensure your ApiResource and ApiScope are connected correctly.
+  - If using in-memory configurations:
+    - Double-check that you've added them properly.
+  - If configurations are stored in a database:
+    - Make sure to seed all necessary ApiResources and ApiScopes.
+
+Following these steps helps establish the right relationship between resources and scopes, preventing authorization errors when validating access tokens.
+
 
 ## Contributing
 
